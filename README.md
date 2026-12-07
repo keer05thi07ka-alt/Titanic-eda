@@ -6,7 +6,7 @@ Exploratory data analysis of the classic Titanic passenger dataset (`891` rows, 
 
 ## Project Files
 - **`titanic_eda.ipynb`** — Full Jupyter Notebook with step-by-step code, explanations, and outputs
-- **`titanic_eda.html`** — Exported static HTML report ([View Live Report](https://keer05thi07ka-alt.github.io/Titanic-eda/titanic_eda.html))
+
 
 ---
 
